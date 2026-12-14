@@ -3,7 +3,13 @@
 Current conditions, a 24-hour forecast, a 3-day forecast, air quality, sun/moon times and
 weather alerts for any location, powered by [WeatherAPI.com](https://www.weatherapi.com/docs/).
 
-<img src="https://api.starhistory.io/png?repos=sunshinelancer828/skycast" width="800" alt="Star History" />
+<a href="https://starhistory.io">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.starhistory.io/png?repos=sunshinelancer828/skycast&style=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.starhistory.io/png?repos=sunshinelancer828/skycast&style=professional" />
+   <img src="https://api.starhistory.io/png?repos=sunshinelancer828/skycast" width="800" alt="Star History" />
+ </picture>
+</a>
 
 ## Setup
 
